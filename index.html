@@ -1392,23 +1392,6 @@
       <button type="button" class="btn-ghost" style="margin-top:12px;" onclick="closeProofModal()">關閉預覽</button>
     </div>
   </div>
-
-    <section id="tab-tutor" class="tab-panel">
-      <div class="section-title">🙋 數學輔導排隊</div>
-      <div class="card">
-        <p>考完訂正後，點你的名字，再點還不懂的題號送出。老師依序叫號，等待時先練變式題。</p>
-        <div id="tutorNames"></div>
-        <div id="tutorQs" style="margin-top:10px;"></div>
-        <button type="button" class="btn-primary" onclick="submitTutor()" style="margin-top:10px;">送出排隊</button>
-        <div id="tutorMsg" style="margin-top:8px;color:#0369a1;"></div>
-      </div>
-      <div class="card">
-        <strong>排隊名單（老師看）</strong>
-        <div id="tutorQueue"></div>
-        <button type="button" class="btn-sm" onclick="nextTutor()">叫下一位</button>
-        <button type="button" class="btn-sm" onclick="clearTutor()">清空</button>
-      </div>
-    </section>
   <nav class="bottom-nav">
     <button type="button" class="nav-btn active" data-tab="home" onclick="switchTab('home')">
       <span class="ico">🏠</span>首頁
@@ -1430,9 +1413,6 @@
     </button>
     <button type="button" class="nav-btn" data-tab="game" onclick="switchTab('game')">
       <span class="ico">🎮</span>遊戲
-    </button>
-    <button type="button" class="nav-btn" data-tab="tutor" onclick="switchTab('tutor');renderTutor()">
-      <span class="ico">🙋</span>輔導
     </button>
     
     
